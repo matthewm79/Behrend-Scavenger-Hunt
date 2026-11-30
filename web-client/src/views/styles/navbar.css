@@ -1,0 +1,81 @@
+.settings-navbar {
+  z-index: 2;
+  display: flex;
+  flex: 0 0 76px;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+  padding: 0 28px;
+  background: linear-gradient(90deg, #001e44 0%, #092c5c 60%, #103c78 100%);
+}
+
+.settings-logo {
+  width: auto;
+  height: 88px;
+  object-fit: contain;
+}
+
+.settings-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(150, 190, 230, 0.45);
+  border-radius: 6px;
+  padding: 8px 18px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+  border-color: #96bee6;
+  background: rgba(150, 190, 230, 0.22);
+}
+
+.nav-gear-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-left: 4px;
+  border: 1px solid rgba(150, 190, 230, 0.5);
+  border-radius: 8px;
+  background: rgba(150, 190, 230, 0.2);
+  color: #96bee6;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.nav-gear-btn.active,
+.nav-gear-btn:hover {
+  background: rgba(150, 190, 230, 0.32);
+}
+
+.nav-gear-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+@media (max-width: 720px) {
+  .settings-navbar {
+    padding: 0 16px;
+  }
+
+  .nav-btn {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+}

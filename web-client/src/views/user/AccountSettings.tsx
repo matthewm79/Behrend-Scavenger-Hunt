@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import "../styles/AccountSettings.css";
 import campusImg from "../../assets/campus.png";
 import logo from "../../assets/behrend.png";
@@ -13,9 +14,9 @@ export function AccountSettings() {
           <button type="button" className="nav-btn">
             Dashboard
           </button>
-          <button type="button" className="nav-btn">
+          <Link to="/hunts" className="nav-btn">
             Hunts
-          </button>
+          </Link>
           
           <button
             type="button"
