@@ -3,11 +3,13 @@
 //import reactLogo from './assets/react.svg'
 //import viteLogo from './assets/vite.svg'
 import { LoginPage } from "./views/user/LoginPage"
+//import { AccountSettings } from "./views/user/AccountSettings"
 import './App.css'
 
 function App() {
   //const [count, setCount] = useState(0)
 
+  //return <AccountSettings/>;
   return <LoginPage />;
 
   /*return (

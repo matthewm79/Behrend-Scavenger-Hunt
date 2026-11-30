@@ -1,0 +1,356 @@
+.settings-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Top Navy Navbar */
+.settings-navbar {
+  height: 76px;
+  background: linear-gradient(90deg, #001E44 0%, #092c5c 60%, #103c78 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  z-index: 2;
+}
+
+.settings-logo {
+  height: 88px;
+  width: auto;
+  object-fit: contain;
+}
+
+.settings-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border: 1px solid rgba(150, 190, 230, 0.45);
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.nav-btn:hover {
+  background: rgba(150, 190, 230, 0.22);
+  border-color: #96bee6;
+}
+
+.nav-gear-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-left: 4px;
+  background: rgba(150, 190, 230, 0.2);
+  color: #96bee6;
+  border: 1px solid rgba(150, 190, 230, 0.5);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.nav-gear-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.nav-gear-btn:hover {
+  background: rgba(150, 190, 230, 0.32);
+}
+
+/* Campus Photo Container */
+.settings-hero {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 20px;
+  background-size: cover;
+  background-position: center;
+}
+
+.settings-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 64, 124, 0.48);
+}
+
+/* Centered White Settings Card */
+.settings-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 820px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 28px 36px 36px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  box-sizing: border-box;
+}
+
+.settings-title {
+  margin: 0 0 28px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #1e407c;
+  color: #001E44;
+  font-size: 1.85rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Two-Column Interior Grid */
+.settings-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 36px;
+  align-items: stretch;
+}
+
+/* Left Preferences Panel */
+.preferences-panel {
+  background: #f2f6fb;
+  border: 1px solid rgba(30, 64, 124, 0.14);
+  border-radius: 10px;
+  padding: 8px 24px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.preference-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(30, 64, 124, 0.12);
+}
+
+.preference-label {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Visual Toggle Switch */
+.toggle-pill {
+  position: relative;
+  width: 48px;
+  height: 26px;
+  background: #cbd5e1;
+  border-radius: 9999px;
+  padding: 3px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.toggle-pill.is-on {
+  background: #1e407c;
+}
+
+.toggle-thumb {
+  display: block;
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease;
+}
+
+.toggle-pill.is-on .toggle-thumb {
+  transform: translateX(22px);
+}
+
+/* Visual Font Size Slider */
+.font-slider-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.font-scale-sm {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #1e407c;
+}
+
+.font-scale-lg {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1e407c;
+}
+
+.slider-track {
+  position: relative;
+  width: 110px;
+  height: 5px;
+  background: #cbd5e1;
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+.slider-fill {
+  width: 50%;
+  height: 100%;
+  background: #1e407c;
+  border-radius: 9999px;
+}
+
+.slider-thumb {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 14px;
+  height: 14px;
+  background: #1e407c;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.privacy-row {
+  padding-top: 18px;
+}
+
+.privacy-link {
+  color: #1e407c;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.privacy-link:hover {
+  color: #001E44;
+}
+
+/* Right Account Panel */
+.account-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar-circle {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #1e407c;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatar-circle svg {
+  width: 40px;
+  height: 40px;
+}
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.profile-name {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.profile-email {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.account-settings-link {
+  margin-top: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1e407c;
+  text-decoration: underline;
+}
+
+.account-settings-link:hover {
+  color: #001E44;
+}
+
+/* Bottom Action Buttons */
+.account-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.btn-logout,
+.btn-delete {
+  width: 210px;
+  height: 42px;
+  border-radius: 9999px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-logout {
+  background: #1e407c;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-logout:hover {
+  background: #001E44;
+}
+
+.btn-delete {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1.5px solid #dc2626;
+}
+
+.btn-delete:hover {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+/* Responsive Stack on Narrow Screens */
+@media (max-width: 720px) {
+  .settings-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .settings-navbar {
+    padding: 0 16px;
+  }
+
+  .nav-btn {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+}
