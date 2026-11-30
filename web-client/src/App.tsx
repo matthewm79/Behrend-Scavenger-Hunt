@@ -1,13 +1,18 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+//import { useState } from 'react'
+//import heroImg from './assets/hero.png'
+//import reactLogo from './assets/react.svg'
+//import viteLogo from './assets/vite.svg'
+//import { LoginPage } from "./views/user/LoginPage"
+import { AccountSettings } from "./views/user/AccountSettings"
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  //const [count, setCount] = useState(0)
 
-  return (
+  //return <AccountSettings/>;
+  return <AccountSettings />;
+
+  /*return (
     <>
       <section id="center">
         <div className="hero">
@@ -116,7 +121,7 @@ function App() {
       <div className="ticks"></div>
       <section id="spacer"></section>
     </>
-  )
+  )*/
 }
 
 export default App

@@ -14,11 +14,9 @@ export function AccountSettings() {
             Dashboard
           </button>
           <button type="button" className="nav-btn">
-            Events
+            Hunts
           </button>
-          <button type="button" className="nav-btn">
-            Search
-          </button>
+          
           <button
             type="button"
             className="nav-gear-btn active"
