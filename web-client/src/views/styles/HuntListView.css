@@ -9,8 +9,9 @@
   min-height: calc(100vh - 76px);
   box-sizing: border-box;
   background-image:
-    linear-gradient(rgba(30, 64, 124, 0.5), rgba(30, 64, 124, 0.5)),
+    linear-gradient(rgba(30, 64, 124, 0.48), rgba(30, 64, 124, 0.48)),
     url('../../assets/campus.png');
+  background-attachment: fixed;
   background-size: cover;
   background-position: center;
   padding: 48px 24px;
