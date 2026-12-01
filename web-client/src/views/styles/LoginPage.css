@@ -6,22 +6,6 @@
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
-/* Top Navy Bar */
-.login-navbar {
-  height: 76px;
-  background: linear-gradient(90deg, #001E44 0%, #092c5c 60%, #103c78 100%);
-  display: flex;
-  align-items: center;
-  padding: 0 28px;
-  z-index: 2;
-}
-
-.login-logo {
-  height: 88px;
-  width: auto;
-  object-fit: contain;
-}
-
 /* Campus Photo Container */
 .login-hero {
   position: relative;
@@ -30,7 +14,6 @@
   align-items: center;
   justify-content: center;
   padding: 32px 16px;
-  background-image: url("/web-client/src/assets/campus.png");
   background-size: cover;
   background-position: center;
 }

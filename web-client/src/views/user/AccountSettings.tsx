@@ -1,9 +1,11 @@
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import "../styles/AccountSettings.css";
 import campusImg from "../../assets/campus.png";
 import logo from "../../assets/behrend.png";
 
 export function AccountSettings() {
+  const navigate = useNavigate();
+
   return (
     <div className="account-page">
       {/* Top Navy Navbar */}
@@ -11,7 +13,11 @@ export function AccountSettings() {
         <img src={logo} alt="Behrend Logo" className="settings-logo" />
 
         <nav className="settings-nav">
-          <button type="button" className="nav-btn">
+          <button
+            type="button"
+            className="nav-btn"
+            onClick={() => navigate("/dashboard")}
+          >
             Dashboard
           </button>
           <Link to="/hunts" className="nav-btn">
@@ -22,6 +28,7 @@ export function AccountSettings() {
             type="button"
             className="nav-gear-btn active"
             aria-label="Settings"
+            onClick={() => navigate("/settings")}
           >
             <svg
               viewBox="0 0 24 24"
@@ -110,7 +117,11 @@ export function AccountSettings() {
               </div>
 
               <div className="account-actions">
-                <button type="button" className="btn-logout">
+                <button
+                  type="button"
+                  className="btn-logout"
+                  onClick={() => navigate("/")}
+                >
                   Log Out
                 </button>
                 <button type="button" className="btn-delete">

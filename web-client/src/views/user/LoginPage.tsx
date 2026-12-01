@@ -1,17 +1,17 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import { NavBar } from "../shared/NavBar";
 import "../styles/LoginPage.css";
 import campusImg from "../../assets/campus.png"
-import logo from "../../assets/behrend.png"
 
 export function LoginPage(){
     const [email, setEmail] = useState<string>("");
     const [password, setPassword] = useState<string>("");
+    const navigate = useNavigate();
 
     return (
     <div className="login-page">
-      <header className="login-navbar">
-        <img src={logo} alt="Logo" className="login-logo" />
-      </header>
+      <NavBar />
 
       <main
         className="login-hero"
@@ -55,7 +55,7 @@ export function LoginPage(){
               <button type="button" className="link-forgot">
                 Forgot password?
               </button>
-              <button type="button" className="btn-guest">
+              <button type="button" className="btn-guest" onClick={() => navigate("/dashboard")}>
                 Continue as Guest
               </button>
             </div>

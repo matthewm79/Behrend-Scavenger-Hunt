@@ -7,9 +7,15 @@ export function NavBar() {
     <header className="settings-navbar">
       <img src={logo} alt="Penn State Behrend" className="settings-logo" />
       <nav className="settings-nav" aria-label="Main navigation">
-        <button type="button" className="nav-btn">
+        <NavLink
+          to="/dashboard"
+          end
+          className={({ isActive }) =>
+            `nav-btn${isActive ? ' active' : ''}`
+          }
+        >
           Dashboard
-        </button>
+        </NavLink>
         <NavLink
           to="/hunts"
           className={({ isActive }) =>
@@ -19,7 +25,7 @@ export function NavBar() {
           Hunts
         </NavLink>
         <NavLink
-          to="/"
+          to="/settings"
           end
           className={({ isActive }) =>
             `nav-gear-btn${isActive ? ' active' : ''}`

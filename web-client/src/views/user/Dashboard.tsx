@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "../styles/Dashboard.css";
 import campusImg from "../../assets/campus.png";
 import logo from "../../assets/behrend.png";
@@ -55,9 +56,10 @@ const MOCK_ADDITIONAL_HUNTS: Hunt[] = [
 ];
 
 export function Dashboard() {
-  const [activeNav, setActiveNav] = useState<string>("dashboard");
+  const [activeNav] = useState<string>("dashboard");
   const [inProgressHunts] = useState<Hunt[]>(MOCK_HUNTS_IN_PROGRESS);
   const [additionalHunts] = useState<Hunt[]>(MOCK_ADDITIONAL_HUNTS);
+  const navigate = useNavigate();
 
   const handleSelectHunt = (hunt: Hunt) => {
     console.log("Selected hunt:", hunt);
@@ -75,28 +77,21 @@ export function Dashboard() {
           <button
             type="button"
             className={`nav-btn ${activeNav === "dashboard" ? "nav-btn--active" : ""}`}
-            onClick={() => setActiveNav("dashboard")}
+            onClick={() => navigate("/dashboard")}
           >
             Dashboard
           </button>
           <button
             type="button"
-            className={`nav-btn ${activeNav === "events" ? "nav-btn--active" : ""}`}
-            onClick={() => setActiveNav("events")}
+            className={`nav-btn ${activeNav === "hunts" ? "nav-btn--active" : ""}`}
+            onClick={() => navigate("/hunts")}
           >
-            Events
-          </button>
-          <button
-            type="button"
-            className={`nav-btn ${activeNav === "search" ? "nav-btn--active" : ""}`}
-            onClick={() => setActiveNav("search")}
-          >
-            Search
+            Hunts
           </button>
           <button
             type="button"
             className={`nav-gear-btn ${activeNav === "settings" ? "nav-gear-btn--active" : ""}`}
-            onClick={() => setActiveNav("settings")}
+            onClick={() => navigate("/settings")}
             aria-label="Settings"
           >
             <svg
