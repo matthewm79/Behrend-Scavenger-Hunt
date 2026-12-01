@@ -1,0 +1,115 @@
+.hunt-details-background {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hunt-details-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(1040px, 100%);
+}
+
+.hunt-details-back-button {
+  align-self: flex-start;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  padding: 8px 18px;
+  background: #fff;
+  color: #1e407c;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.hunt-details-back-button:hover {
+  border-color: #96bee6;
+  background: #f2f6fb;
+}
+
+.hunt-details-back-button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.hunt-details-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  width: min(1040px, 100%);
+  min-height: 420px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+.hunt-details-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(24px, 4vw, 48px);
+}
+
+.hunt-details-hunt-image {
+  display: block;
+  width: 180px;
+  height: 150px;
+  margin-bottom: 24px;
+  border: 1px solid #d5dce7;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.hunt-details-title {
+  margin: 0 0 20px;
+  color: #001e44;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: 1.1;
+}
+
+.hunt-details-description {
+  color: #334155;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.hunt-details-map-frame {
+  min-height: 420px;
+  box-sizing: border-box;
+  padding-right: 20px;
+  background: #fff;
+}
+
+.hunt-details-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .hunt-details-background {
+    align-items: flex-start;
+  }
+
+  .hunt-details-card {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .hunt-details-copy {
+    padding: 28px 24px;
+  }
+
+  .hunt-details-map-frame,
+  .hunt-details-map {
+    height: 280px;
+    min-height: 280px;
+  }
+}
