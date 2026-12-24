@@ -57,10 +57,32 @@
   box-sizing: border-box;
 }
 
+/* Main choice: Penn State login or guest */
+.login-options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Guest age step */
 .login-form {
   display: flex;
   flex-direction: column;
   gap: 18px;
+}
+
+.card-heading {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e407c;
+}
+
+.card-text {
+  margin: -6px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #4b5563;
 }
 
 .form-group {
@@ -86,80 +108,115 @@
   transition: border-color 0.15s ease;
 }
 
-.form-input::placeholder {
-  color: #9ca3af;
-}
-
 .form-input:focus {
-  border-color: #96bee6;
+  border-color: #1e407c;
 }
 
 .form-error {
   margin: 0;
-  color: #dc2626;
+  color: #b91c1c;
   font-size: 0.85rem;
 }
 
-/* Dark Charcoal Sign In Button */
-.btn-sign-in {
-  margin-top: 4px;
-  height: 42px;
+/* Primary action: Penn State navy */
+.btn-psu {
+  height: 44px;
   width: 100%;
-  background: #2b2b2b;
+  background: #1e407c;
   color: #ffffff;
   border: none;
   border-radius: 6px;
   font-size: 0.95rem;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
   transition: background-color 0.15s ease;
 }
 
-.btn-sign-in:hover:not(:disabled) {
-  background: #1a1a1a;
+.btn-psu:hover {
+  background: #162f5c;
 }
 
-.btn-sign-in:disabled {
-  opacity: 0.65;
-  cursor: not-allowed;
-}
-
-/* Bottom Row inside Card */
-.card-footer {
-  margin-top: 18px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.link-forgot {
-  background: none;
-  border: none;
-  padding: 0;
-  color: #96bee6;
-  font-size: 0.875rem;
-  text-decoration: underline;
-  cursor: pointer;
-}
-
-.link-forgot:hover {
-  color: #1e407c;
-}
-
-/* Light Blue Pill Guest Button */
+/* Secondary action: outlined, so text stays readable (WCAG contrast) */
 .btn-guest {
-  background: #96bee6;
-  color: #ffffff;
-  border: none;
-  border-radius: 9999px;
-  padding: 9px 18px;
-  font-size: 0.85rem;
+  height: 44px;
+  width: 100%;
+  background: #ffffff;
+  color: #1e407c;
+  border: 2px solid #1e407c;
+  border-radius: 6px;
+  font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
   transition: background-color 0.15s ease;
 }
 
 .btn-guest:hover {
-  background: #96bee6;
+  background: #eef4fb;
+}
+
+/* "or" divider between the two options */
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.login-divider::before,
+.login-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #d1d5db;
+}
+
+.login-help {
+  margin: 0;
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #4b5563;
+}
+
+/* Shown to guests under 13 */
+.age-notice {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px;
+  background: #eef4fb;
+  border-left: 4px solid #1e407c;
+  border-radius: 6px;
+}
+
+.age-notice p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #1f2937;
+}
+
+.link-back {
+  align-self: center;
+  background: none;
+  border: none;
+  padding: 0;
+  color: #1e407c;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.link-back:hover {
+  color: #162f5c;
+}
+
+/* Visible keyboard focus on every control */
+.btn-psu:focus-visible,
+.btn-guest:focus-visible,
+.link-back:focus-visible,
+.form-input:focus-visible {
+  outline: 3px solid #96bee6;
+  outline-offset: 2px;
 }
